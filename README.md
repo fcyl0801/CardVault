@@ -72,7 +72,6 @@ HANDOVER.md          维护交接文档（模块接口清单 / 数据布局 / �
 
 ### 开发约定
 
-- 源码只写英文、不加注释。
 - 无 `INTERNET`、仅 `CAMERA`、`allowBackup=false`、`FLAG_SECURE` 为硬约束，改动需保持。
 - 发布签名必须沿用同一把 release key，否则无法覆盖升级；密钥不提交仓库。
 
@@ -138,7 +137,6 @@ gradlew.bat assembleRelease --offline
 
 ### Development notes
 
-- Source code is English-only with no comments.
 - Hard constraints: no `INTERNET`, only `CAMERA`, `allowBackup=false`, `FLAG_SECURE` — keep them in every change.
 - Release builds must keep using the same release key or users can't upgrade in place; never commit keys.
 
