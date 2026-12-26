@@ -1,0 +1,2 @@
+-keep class com.cardvault.app.** { *; }
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod,Exceptions
