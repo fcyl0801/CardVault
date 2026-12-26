@@ -16,7 +16,7 @@
 | Compose Compiler | 1.5.11（Compose BOM 2023.10.01） |
 | JDK | 17 |
 | 第三方依赖 | core-ktx 1.12.0、activity-compose 1.8.2、lifecycle-runtime-ktx 2.7.0、compose ui / material3、coroutines 1.7.3、CameraX 1.3.2 |
-| 应用代码量 | 9 个 Kotlin 文件，约 4,800 行（全部英文代码，无注释） |
+| 应用代码量 | 9 个 Kotlin 文件，约 4,800 行 |
 | OCR 资源 | `app/src/main/assets/digits.bin`（约 20 KB 离线数字模板库） |
 
 ## 2. 构建方式
